@@ -143,7 +143,13 @@ for r in due:
         tp = name[3:].rsplit('-', 1)[0]
         if not os.path.exists(local) and tp in DV:
             local = H + '/v2_' + tp + '.mp4'
-            subprocess.run(['curl', '-sS', '-L', '-m', '900', '-o', local, 'https://drive.usercontent.google.com/download?id=%s&export=download&confirm=t' % DV[tp]])
+            if DV[tp].startswith('zip:'):   # the owner uploaded an archive of 7 videos: take this one out of it
+                zp = H + '/v2zip_' + DV[tp][4:] + '.zip'
+                if not os.path.exists(zp): subprocess.run(['curl', '-sS', '-L', '-m', '1800', '-o', zp, 'https://drive.usercontent.google.com/download?id=%s&export=download&confirm=t' % DV[tp][4:]])
+                try:
+                    with zipfile.ZipFile(zp) as z: open(local, 'wb').write(z.read('4geo-%s-kz.mp4' % tp))
+                except Exception as e: print('zip error', e)
+            else: subprocess.run(['curl', '-sS', '-L', '-m', '900', '-o', local, 'https://drive.usercontent.google.com/download?id=%s&export=download&confirm=t' % DV[tp]])
         if not os.path.exists(local) or os.path.getsize(local) < 1000000: print('FAILED', r[0], r[1], name, 'video not ready', local); continue
         cap = H + '/cap_now.txt'; open(cap, 'w', encoding='utf-8').write(r[5])
         cv = [v for k, v in IDS['covers'].items() if k.endswith('-%s-kz' % tp)]   # same cover as the earlier Kazakh video of this topic
