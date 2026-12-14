@@ -1,0 +1,3902 @@
+[
+{
+"a3": "AFG",
+"ru": "Афганистан",
+"kk": "Ауғанстан",
+"sub": "Southern Asia",
+"cont": "Asia",
+"cap_ru": "Кабул",
+"cap_kk": "Кабул",
+"cap_ll": [
+69.181314,
+34.518636
+],
+"cap_ok": true,
+"area": 642182,
+"nb": [
+"CHN",
+"IRN",
+"PAK",
+"TKM",
+"UZB",
+"TJK"
+]
+},
+{
+"a3": "AGO",
+"ru": "Ангола",
+"kk": "Ангола",
+"sub": "Middle Africa",
+"cont": "Africa",
+"cap_ru": "Луанда",
+"cap_kk": "Луанда",
+"cap_ll": [
+13.232481,
+-8.83634
+],
+"cap_ok": true,
+"area": 1244654,
+"nb": [
+"COD",
+"NAM",
+"ZMB",
+"COG"
+]
+},
+{
+"a3": "ALB",
+"ru": "Албания",
+"kk": "Албания",
+"sub": "Southern Europe",
+"cont": "Europe",
+"cap_ru": "Тирана",
+"cap_kk": "Тирана",
+"cap_ll": [
+19.818883,
+41.327541
+],
+"cap_ok": true,
+"area": 28336,
+"nb": [
+"GRC",
+"SRB",
+"MKD",
+"MNE"
+]
+},
+{
+"a3": "AND",
+"ru": "Андорра",
+"kk": "Андорра",
+"sub": "Southern Europe",
+"cont": "Europe",
+"cap_ru": "Андорра-ла-Велья",
+"cap_kk": "Андорра-ла-Велья",
+"cap_ll": [
+1.516486,
+42.500001
+],
+"cap_ok": true,
+"area": 452,
+"nb": [
+"FRA",
+"ESP"
+]
+},
+{
+"a3": "ARE",
+"ru": "ОАЭ",
+"kk": "БАӘ",
+"sub": "Western Asia",
+"cont": "Asia",
+"cap_ru": "Абу-Даби",
+"cap_kk": "Әбу-Даби",
+"cap_ll": [
+54.366593,
+24.466684
+],
+"cap_ok": true,
+"area": 71085,
+"nb": [
+"SAU",
+"OMN"
+]
+},
+{
+"a3": "ARG",
+"ru": "Аргентина",
+"kk": "Аргентина",
+"sub": "South America",
+"cont": "South America",
+"cap_ru": "Буэнос-Айрес",
+"cap_kk": "Буэнос-Айрес",
+"cap_ll": [
+-58.399477,
+-34.600556
+],
+"cap_ok": true,
+"area": 2782897,
+"nb": [
+"BRA",
+"BOL",
+"CHL",
+"PRY",
+"URY"
+]
+},
+{
+"a3": "ARM",
+"ru": "Армения",
+"kk": "Армения",
+"sub": "Western Asia",
+"cont": "Asia",
+"cap_ru": "Ереван",
+"cap_kk": "Ереван",
+"cap_ll": [
+44.511606,
+40.183097
+],
+"cap_ok": true,
+"area": 29588,
+"nb": [
+"IRN",
+"TUR",
+"AZE",
+"GEO"
+]
+},
+{
+"a3": "ATG",
+"ru": "Антигуа и Барбуда",
+"kk": "Антигуа және Барбуда",
+"sub": "Caribbean",
+"cont": "North America",
+"cap_ru": "Сент-Джонс",
+"cap_kk": "Сент-Джонс",
+"cap_ll": [
+-61.850034,
+17.118037
+],
+"cap_ok": true,
+"area": 452,
+"nb": []
+},
+{
+"a3": "AUS",
+"ru": "Австралия",
+"kk": "Австралия",
+"sub": "Australia and New Zealand",
+"cont": "Oceania",
+"cap_ru": "Канберра",
+"cap_kk": "Канберра",
+"cap_ll": [
+149.129026,
+-35.283029
+],
+"cap_ok": true,
+"area": 7691175,
+"nb": []
+},
+{
+"a3": "AUT",
+"ru": "Австрия",
+"kk": "Австрия",
+"sub": "Western Europe",
+"cont": "Europe",
+"cap_ru": "Вена",
+"cap_kk": "Вена",
+"cap_ll": [
+16.364693,
+48.201961
+],
+"cap_ok": true,
+"area": 83993,
+"nb": [
+"DEU",
+"ITA",
+"HUN",
+"CZE",
+"SVK",
+"CHE",
+"SVN",
+"LIE"
+]
+},
+{
+"a3": "AZE",
+"ru": "Азербайджан",
+"kk": "Әзірбайжан",
+"sub": "Western Asia",
+"cont": "Asia",
+"cap_ru": "Баку",
+"cap_kk": "Баку",
+"cap_ll": [
+49.860271,
+40.397218
+],
+"cap_ok": true,
+"area": 86250,
+"nb": [
+"RUS",
+"IRN",
+"TUR",
+"GEO",
+"ARM"
+]
+},
+{
+"a3": "BDI",
+"ru": "Бурунди",
+"kk": "Бурунди",
+"sub": "Eastern Africa",
+"cont": "Africa",
+"cap_ru": "Бужумбура",
+"cap_kk": "Бужумбура",
+"cap_ll": [
+29.360006,
+-3.376087
+],
+"cap_ok": true,
+"area": 27041,
+"nb": [
+"COD",
+"TZA",
+"RWA"
+]
+},
+{
+"a3": "BEL",
+"ru": "Бельгия",
+"kk": "Бельгия",
+"sub": "Western Europe",
+"cont": "Europe",
+"cap_ru": "Брюссель",
+"cap_kk": "Брюссель",
+"cap_ll": [
+4.331371,
+50.835263
+],
+"cap_ok": true,
+"area": 30670,
+"nb": [
+"FRA",
+"DEU",
+"NLD",
+"LUX"
+]
+},
+{
+"a3": "BEN",
+"ru": "Бенин",
+"kk": "Бенин",
+"sub": "Western Africa",
+"cont": "Africa",
+"cap_ru": "Порто-Ново",
+"cap_kk": "Порто-Ново",
+"cap_ll": [
+2.6,
+6.5
+],
+"cap_ok": true,
+"area": 116113,
+"nb": [
+"NER",
+"NGA",
+"BFA",
+"TGO"
+]
+},
+{
+"a3": "BFA",
+"ru": "Буркина-Фасо",
+"kk": "Буркина-Фасо",
+"sub": "Western Africa",
+"cont": "Africa",
+"cap_ru": "Уагадугу",
+"cap_kk": "Уагадугу",
+"cap_ll": [
+-1.52667,
+12.372262
+],
+"cap_ok": true,
+"area": 272769,
+"nb": [
+"MLI",
+"NER",
+"CIV",
+"GHA",
+"BEN",
+"TGO"
+]
+},
+{
+"a3": "BGD",
+"ru": "Бангладеш",
+"kk": "Бангладеш",
+"sub": "Southern Asia",
+"cont": "Asia",
+"cap_ru": "Дакка",
+"cap_kk": "Дакка",
+"cap_ll": [
+90.406634,
+23.725006
+],
+"cap_ok": true,
+"area": 136904,
+"nb": [
+"IND",
+"MMR"
+]
+},
+{
+"a3": "BGR",
+"ru": "Болгария",
+"kk": "Болгария",
+"sub": "Eastern Europe",
+"cont": "Europe",
+"cap_ru": "София",
+"cap_kk": "София",
+"cap_ll": [
+23.314708,
+42.685295
+],
+"cap_ok": true,
+"area": 112761,
+"nb": [
+"TUR",
+"ROU",
+"GRC",
+"SRB",
+"MKD"
+]
+},
+{
+"a3": "BHR",
+"ru": "Бахрейн",
+"kk": "Бахрейн",
+"sub": "Western Asia",
+"cont": "Asia",
+"cap_ru": "Манама",
+"cap_kk": "Манама",
+"cap_ll": [
+50.583052,
+26.236136
+],
+"cap_ok": true,
+"area": 688,
+"nb": []
+},
+{
+"a3": "BHS",
+"ru": "Багамы",
+"kk": "Багам аралдары",
+"sub": "Caribbean",
+"cont": "North America",
+"cap_ru": "Нассау",
+"cap_kk": "Нассау",
+"cap_ll": [
+-77.350044,
+25.08339
+],
+"cap_ok": true,
+"area": 12604,
+"nb": []
+},
+{
+"a3": "BIH",
+"ru": "Босния и Герцеговина",
+"kk": "Босния және Герцеговина",
+"sub": "Southern Europe",
+"cont": "Europe",
+"cap_ru": "Сараево",
+"cap_kk": "Сараево",
+"cap_ll": [
+18.383002,
+43.850022
+],
+"cap_ok": true,
+"area": 51827,
+"nb": [
+"SRB",
+"HRV",
+"MNE"
+]
+},
+{
+"a3": "BLR",
+"ru": "Беларусь",
+"kk": "Беларусь",
+"sub": "Eastern Europe",
+"cont": "Europe",
+"cap_ru": "Минск",
+"cap_kk": "Минск",
+"cap_ll": [
+27.564681,
+53.901923
+],
+"cap_ok": true,
+"area": 207499,
+"nb": [
+"RUS",
+"UKR",
+"POL",
+"LTU",
+"LVA"
+]
+},
+{
+"a3": "BLZ",
+"ru": "Белиз",
+"kk": "Белиз",
+"sub": "Central America",
+"cont": "North America",
+"cap_ru": "Бельмопан",
+"cap_kk": "Бельмопан",
+"cap_ll": [
+-88.767073,
+17.252034
+],
+"cap_ok": true,
+"area": 22299,
+"nb": [
+"MEX",
+"GTM"
+]
+},
+{
+"a3": "BOL",
+"ru": "Боливия",
+"kk": "Боливия",
+"sub": "South America",
+"cont": "South America",
+"cap_ru": "Сукре",
+"cap_kk": "Сукре",
+"cap_ll": [
+-65.259516,
+-19.040971
+],
+"cap_ok": false,
+"area": 1086811,
+"nb": [
+"BRA",
+"ARG",
+"PER",
+"CHL",
+"PRY"
+]
+},
+{
+"a3": "BRA",
+"ru": "Бразилия",
+"kk": "Бразилия",
+"sub": "South America",
+"cont": "South America",
+"cap_ru": "Бразилиа",
+"cap_kk": "Бразилиа",
+"cap_ll": [
+-47.917998,
+-15.781394
+],
+"cap_ok": true,
+"area": 8472670,
+"nb": [
+"ARG",
+"PER",
+"COL",
+"BOL",
+"VEN",
+"FRA",
+"PRY",
+"GUY",
+"URY",
+"SUR"
+]
+},
+{
+"a3": "BRB",
+"ru": "Барбадос",
+"kk": "Барбадос",
+"sub": "Caribbean",
+"cont": "North America",
+"cap_ru": "Бриджтаун",
+"cap_kk": "Бриджтаун",
+"cap_ll": [
+-59.616527,
+13.102003
+],
+"cap_ok": true,
+"area": 444,
+"nb": []
+},
+{
+"a3": "BRN",
+"ru": "Бруней",
+"kk": "Бруней",
+"sub": "South-Eastern Asia",
+"cont": "Asia",
+"cap_ru": "Бандар-Сери-Бегаван",
+"cap_kk": "Бандар-Сери-Бегаван",
+"cap_ll": [
+114.933284,
+4.883331
+],
+"cap_ok": true,
+"area": 5717,
+"nb": [
+"MYS"
+]
+},
+{
+"a3": "BTN",
+"ru": "Бутан",
+"kk": "Бутан",
+"sub": "Southern Asia",
+"cont": "Asia",
+"cap_ru": "Тхимпху",
+"cap_kk": "Тхимпху",
+"cap_ll": [
+89.639014,
+27.472986
+],
+"cap_ok": true,
+"area": 40421,
+"nb": [
+"CHN",
+"IND"
+]
+},
+{
+"a3": "BWA",
+"ru": "Ботсвана",
+"kk": "Ботсвана",
+"sub": "Southern Africa",
+"cont": "Africa",
+"cap_ru": "Габороне",
+"cap_kk": "Габороне",
+"cap_ll": [
+25.911948,
+-24.646314
+],
+"cap_ok": true,
+"area": 579029,
+"nb": [
+"ZAF",
+"NAM",
+"ZMB",
+"ZWE"
+]
+},
+{
+"a3": "CAF",
+"ru": "ЦАР",
+"kk": "ОАР",
+"sub": "Middle Africa",
+"cont": "Africa",
+"cap_ru": "Банги",
+"cap_kk": "Банги",
+"cap_ll": [
+18.558288,
+4.366644
+],
+"cap_ok": true,
+"area": 617984,
+"nb": [
+"COD",
+"SDN",
+"TCD",
+"SDS",
+"CMR",
+"COG"
+]
+},
+{
+"a3": "CAN",
+"ru": "Канада",
+"kk": "Канада",
+"sub": "Northern America",
+"cont": "North America",
+"cap_ru": "Оттава",
+"cap_kk": "Оттава",
+"cap_ll": [
+-75.701961,
+45.418643
+],
+"cap_ok": true,
+"area": 9945629,
+"nb": [
+"USA"
+]
+},
+{
+"a3": "CHE",
+"ru": "Швейцария",
+"kk": "Швейцария",
+"sub": "Western Europe",
+"cont": "Europe",
+"cap_ru": "Берн",
+"cap_kk": "Берн",
+"cap_ll": [
+7.466976,
+46.916683
+],
+"cap_ok": true,
+"area": 41436,
+"nb": [
+"FRA",
+"DEU",
+"ITA",
+"AUT",
+"LIE"
+]
+},
+{
+"a3": "CHL",
+"ru": "Чили",
+"kk": "Чили",
+"sub": "South America",
+"cont": "South America",
+"cap_ru": "Сантьяго",
+"cap_kk": "Сантьяго",
+"cap_ll": [
+-70.668987,
+-33.448068
+],
+"cap_ok": true,
+"area": 736593,
+"nb": [
+"ARG",
+"PER",
+"BOL"
+]
+},
+{
+"a3": "CHN",
+"ru": "Китай",
+"kk": "Қытай",
+"sub": "Eastern Asia",
+"cont": "Asia",
+"cap_ru": "Пекин",
+"cap_kk": "Бейжің",
+"cap_ll": [
+116.38634,
+39.930838
+],
+"cap_ok": true,
+"area": 9411437,
+"nb": [
+"RUS",
+"IND",
+"KAZ",
+"MNG",
+"PAK",
+"MMR",
+"AFG",
+"VNM",
+"LAO",
+"KGZ",
+"NPL",
+"TJK",
+"PRK",
+"BTN"
+]
+},
+{
+"a3": "CIV",
+"ru": "Кот-д’Ивуар",
+"kk": "Кот-д’Ивуар",
+"sub": "Western Africa",
+"cont": "Africa",
+"cap_ru": "Ямусукро",
+"cap_kk": "Ямусукро",
+"cap_ll": [
+-5.275503,
+6.818381
+],
+"cap_ok": false,
+"area": 320677,
+"nb": [
+"MLI",
+"BFA",
+"GIN",
+"GHA",
+"LBR"
+]
+},
+{
+"a3": "CMR",
+"ru": "Камерун",
+"kk": "Камерун",
+"sub": "Middle Africa",
+"cont": "Africa",
+"cap_ru": "Яунде",
+"cap_kk": "Яунде",
+"cap_ll": [
+11.514705,
+3.868647
+],
+"cap_ok": true,
+"area": 464319,
+"nb": [
+"TCD",
+"NGA",
+"CAF",
+"COG",
+"GAB",
+"GNQ"
+]
+},
+{
+"a3": "COD",
+"ru": "ДР Конго",
+"kk": "Конго ДР",
+"sub": "Middle Africa",
+"cont": "Africa",
+"cap_ru": "Киншаса",
+"cap_kk": "Киншаса",
+"cap_ll": [
+15.313026,
+-4.327778
+],
+"cap_ok": true,
+"area": 2325240,
+"nb": [
+"AGO",
+"TZA",
+"ZMB",
+"SDS",
+"CAF",
+"COG",
+"UGA",
+"BDI",
+"RWA"
+]
+},
+{
+"a3": "COG",
+"ru": "Республика Конго",
+"kk": "Конго Республикасы",
+"sub": "Middle Africa",
+"cont": "Africa",
+"cap_ru": "Браззавиль",
+"cap_kk": "Браззавиль",
+"cap_ll": [
+15.282744,
+-4.25724
+],
+"cap_ok": true,
+"area": 344889,
+"nb": [
+"COD",
+"AGO",
+"CAF",
+"CMR",
+"GAB"
+]
+},
+{
+"a3": "COL",
+"ru": "Колумбия",
+"kk": "Колумбия",
+"sub": "South America",
+"cont": "South America",
+"cap_ru": "Богота",
+"cap_kk": "Богота",
+"cap_ll": [
+-74.08529,
+4.598369
+],
+"cap_ok": true,
+"area": 1135118,
+"nb": [
+"BRA",
+"PER",
+"VEN",
+"ECU",
+"PAN"
+]
+},
+{
+"a3": "COM",
+"ru": "Коморы",
+"kk": "Комор аралдары",
+"sub": "Eastern Africa",
+"cont": "Africa",
+"cap_ru": "Морони",
+"cap_kk": "Морони",
+"cap_ll": [
+43.240244,
+-11.704158
+],
+"cap_ok": true,
+"area": 1672,
+"nb": []
+},
+{
+"a3": "CPV",
+"ru": "Кабо-Верде",
+"kk": "Кабо-Верде",
+"sub": "Western Africa",
+"cont": "Africa",
+"cap_ru": "Прая",
+"cap_kk": "Прая",
+"cap_ll": [
+-23.516689,
+14.916698
+],
+"cap_ok": true,
+"area": 3927,
+"nb": []
+},
+{
+"a3": "CRI",
+"ru": "Коста-Рика",
+"kk": "Коста-Рика",
+"sub": "Central America",
+"cont": "North America",
+"cap_ru": "Сан-Хосе",
+"cap_kk": "Сан-Хосе",
+"cap_ll": [
+-84.085997,
+9.936958
+],
+"cap_ok": true,
+"area": 51151,
+"nb": [
+"NIC",
+"PAN"
+]
+},
+{
+"a3": "CUB",
+"ru": "Куба",
+"kk": "Куба",
+"sub": "Caribbean",
+"cont": "North America",
+"cap_ru": "Гавана",
+"cap_kk": "Гавана",
+"cap_ll": [
+-82.366128,
+23.133905
+],
+"cap_ok": true,
+"area": 109929,
+"nb": []
+},
+{
+"a3": "CYP",
+"ru": "Кипр",
+"kk": "Кипр",
+"sub": "Western Asia",
+"cont": "Asia",
+"cap_ru": "Никосия",
+"cap_kk": "Никосия",
+"cap_ll": [
+33.366635,
+35.166677
+],
+"cap_ok": true,
+"area": 9056,
+"nb": []
+},
+{
+"a3": "CZE",
+"ru": "Чехия",
+"kk": "Чехия",
+"sub": "Eastern Europe",
+"cont": "Europe",
+"cap_ru": "Прага",
+"cap_kk": "Прага",
+"cap_ll": [
+14.464034,
+50.085283
+],
+"cap_ok": true,
+"area": 78759,
+"nb": [
+"DEU",
+"POL",
+"AUT",
+"SVK"
+]
+},
+{
+"a3": "DEU",
+"ru": "Германия",
+"kk": "Германия",
+"sub": "Western Europe",
+"cont": "Europe",
+"cap_ru": "Берлин",
+"cap_kk": "Берлин",
+"cap_ll": [
+13.399603,
+52.523765
+],
+"cap_ok": true,
+"area": 357674,
+"nb": [
+"FRA",
+"POL",
+"AUT",
+"CZE",
+"DNK",
+"CHE",
+"NLD",
+"BEL",
+"LUX"
+]
+},
+{
+"a3": "DJI",
+"ru": "Джибути",
+"kk": "Джибути",
+"sub": "Eastern Africa",
+"cont": "Africa",
+"cap_ru": "Джибути",
+"cap_kk": "Джибути",
+"cap_ll": [
+43.148002,
+11.595015
+],
+"cap_ok": true,
+"area": 21848,
+"nb": [
+"ETH",
+"SOM",
+"ERI"
+]
+},
+{
+"a3": "DMA",
+"ru": "Доминика",
+"kk": "Доминика",
+"sub": "Caribbean",
+"cont": "North America",
+"cap_ru": "Розо",
+"cap_kk": "Розо",
+"cap_ll": [
+-61.387013,
+15.301016
+],
+"cap_ok": true,
+"area": 730,
+"nb": []
+},
+{
+"a3": "DNK",
+"ru": "Дания",
+"kk": "Дания",
+"sub": "Northern Europe",
+"cont": "Europe",
+"cap_ru": "Копенгаген",
+"cap_kk": "Копенгаген",
+"cap_ll": [
+12.56154,
+55.68051
+],
+"cap_ok": true,
+"area": 42696,
+"nb": [
+"DEU"
+]
+},
+{
+"a3": "DOM",
+"ru": "Доминиканская Республика",
+"kk": "Доминикан Республикасы",
+"sub": "Caribbean",
+"cont": "North America",
+"cap_ru": "Санто-Доминго",
+"cap_kk": "Санто-Доминго",
+"cap_ll": [
+-69.902031,
+18.472019
+],
+"cap_ok": true,
+"area": 48440,
+"nb": [
+"HTI"
+]
+},
+{
+"a3": "DZA",
+"ru": "Алжир",
+"kk": "Алжир",
+"sub": "Northern Africa",
+"cont": "Africa",
+"cap_ru": "Алжир",
+"cap_kk": "Алжир",
+"cap_ll": [
+3.048607,
+36.765011
+],
+"cap_ok": true,
+"area": 2308858,
+"nb": [
+"LBY",
+"MLI",
+"NER",
+"MRT",
+"MAR",
+"TUN"
+]
+},
+{
+"a3": "ECU",
+"ru": "Эквадор",
+"kk": "Эквадор",
+"sub": "South America",
+"cont": "South America",
+"cap_ru": "Кито",
+"cap_kk": "Кито",
+"cap_ll": [
+-78.501997,
+-0.213042
+],
+"cap_ok": true,
+"area": 255014,
+"nb": [
+"PER",
+"COL"
+]
+},
+{
+"a3": "EGY",
+"ru": "Египет",
+"kk": "Мысыр",
+"sub": "Northern Africa",
+"cont": "Africa",
+"cap_ru": "Каир",
+"cap_kk": "Каир",
+"cap_ll": [
+31.248022,
+30.051906
+],
+"cap_ok": true,
+"area": 1001058,
+"nb": [
+"SDN",
+"LBY",
+"ISR",
+"PSX"
+]
+},
+{
+"a3": "ERI",
+"ru": "Эритрея",
+"kk": "Эритрея",
+"sub": "Eastern Africa",
+"cont": "Africa",
+"cap_ru": "Асмэра",
+"cap_kk": "Асмэра",
+"cap_ll": [
+38.933324,
+15.333339
+],
+"cap_ok": true,
+"area": 122538,
+"nb": [
+"SDN",
+"ETH",
+"DJI"
+]
+},
+{
+"a3": "ESP",
+"ru": "Испания",
+"kk": "Испания",
+"sub": "Southern Europe",
+"cont": "Europe",
+"cap_ru": "Мадрид",
+"cap_kk": "Мадрид",
+"cap_ll": [
+-3.685298,
+40.401972
+],
+"cap_ok": true,
+"area": 506884,
+"nb": [
+"FRA",
+"MAR",
+"PRT",
+"AND"
+]
+},
+{
+"a3": "EST",
+"ru": "Эстония",
+"kk": "Эстония",
+"sub": "Northern Europe",
+"cont": "Europe",
+"cap_ru": "Таллин",
+"cap_kk": "Таллин",
+"cap_ll": [
+24.728041,
+59.433877
+],
+"cap_ok": true,
+"area": 45819,
+"nb": [
+"RUS",
+"LVA"
+]
+},
+{
+"a3": "ETH",
+"ru": "Эфиопия",
+"kk": "Эфиопия",
+"sub": "Eastern Africa",
+"cont": "Africa",
+"cap_ru": "Аддис-Абеба",
+"cap_kk": "Аддис-Абеба",
+"cap_ll": [
+38.698059,
+9.035256
+],
+"cap_ok": true,
+"area": 1127376,
+"nb": [
+"SDN",
+"SOM",
+"SDS",
+"KEN",
+"ERI",
+"DJI"
+]
+},
+{
+"a3": "FIN",
+"ru": "Финляндия",
+"kk": "Финляндия",
+"sub": "Northern Europe",
+"cont": "Europe",
+"cap_ru": "Хельсинки",
+"cap_kk": "Хельсинки",
+"cap_ll": [
+24.932181,
+60.177509
+],
+"cap_ok": true,
+"area": 333059,
+"nb": [
+"RUS",
+"SWE",
+"NOR"
+]
+},
+{
+"a3": "FJI",
+"ru": "Фиджи",
+"kk": "Фиджи",
+"sub": "Melanesia",
+"cont": "Oceania",
+"cap_ru": "Сува",
+"cap_kk": "Сува",
+"cap_ll": [
+178.441707,
+-18.133016
+],
+"cap_ok": true,
+"area": 18930,
+"nb": []
+},
+{
+"a3": "FRA",
+"ru": "Франция",
+"kk": "Франция",
+"sub": "Western Europe",
+"cont": "Europe",
+"cap_ru": "Париж",
+"cap_kk": "Париж",
+"cap_ll": [
+2.33139,
+48.868639
+],
+"cap_ok": true,
+"area": 636759,
+"nb": [
+"BRA",
+"ESP",
+"DEU",
+"ITA",
+"SUR",
+"CHE",
+"BEL",
+"LUX",
+"AND",
+"MCO"
+]
+},
+{
+"a3": "FSM",
+"ru": "Микронезия",
+"kk": "Микронезия",
+"sub": "Micronesia",
+"cont": "Oceania",
+"cap_ru": "Паликир",
+"cap_kk": "Паликир",
+"cap_ll": [
+158.149974,
+6.916644
+],
+"cap_ok": false,
+"area": 634,
+"nb": []
+},
+{
+"a3": "GAB",
+"ru": "Габон",
+"kk": "Габон",
+"sub": "Middle Africa",
+"cont": "Africa",
+"cap_ru": "Либревиль",
+"cap_kk": "Либревиль",
+"cap_ll": [
+9.457965,
+0.385389
+],
+"cap_ok": true,
+"area": 259968,
+"nb": [
+"CMR",
+"COG",
+"GNQ"
+]
+},
+{
+"a3": "GBR",
+"ru": "Великобритания",
+"kk": "Ұлыбритания",
+"sub": "Northern Europe",
+"cont": "Europe",
+"cap_ru": "Лондон",
+"cap_kk": "Лондон",
+"cap_ll": [
+-0.118668,
+51.501941
+],
+"cap_ok": true,
+"area": 243783,
+"nb": [
+"IRL"
+]
+},
+{
+"a3": "GEO",
+"ru": "Грузия",
+"kk": "Грузия",
+"sub": "Western Asia",
+"cont": "Asia",
+"cap_ru": "Тбилиси",
+"cap_kk": "Тбилиси",
+"cap_ll": [
+44.78885,
+41.726956
+],
+"cap_ok": true,
+"area": 69571,
+"nb": [
+"RUS",
+"TUR",
+"AZE",
+"ARM"
+]
+},
+{
+"a3": "GHA",
+"ru": "Гана",
+"kk": "Гана",
+"sub": "Western Africa",
+"cont": "Africa",
+"cap_ru": "Аккра",
+"cap_kk": "Аккра",
+"cap_ll": [
+-0.218662,
+5.551981
+],
+"cap_ok": true,
+"area": 238669,
+"nb": [
+"CIV",
+"BFA",
+"TGO"
+]
+},
+{
+"a3": "GIN",
+"ru": "Гвинея",
+"kk": "Гвинея",
+"sub": "Western Africa",
+"cont": "Africa",
+"cap_ru": "Конакри",
+"cap_kk": "Конакри",
+"cap_ll": [
+-13.682181,
+9.533469
+],
+"cap_ok": true,
+"area": 244302,
+"nb": [
+"MLI",
+"CIV",
+"SEN",
+"LBR",
+"SLE",
+"GNB"
+]
+},
+{
+"a3": "GMB",
+"ru": "Гамбия",
+"kk": "Гамбия",
+"sub": "Western Africa",
+"cont": "Africa",
+"cap_ru": "Банжул",
+"cap_kk": "Банжул",
+"cap_ll": [
+-16.591702,
+13.453877
+],
+"cap_ok": true,
+"area": 10501,
+"nb": [
+"SEN"
+]
+},
+{
+"a3": "GNB",
+"ru": "Гвинея-Бисау",
+"kk": "Гвинея-Бисау",
+"sub": "Western Africa",
+"cont": "Africa",
+"cap_ru": "Бисау",
+"cap_kk": "Бисау",
+"cap_ll": [
+-15.598361,
+11.865024
+],
+"cap_ok": true,
+"area": 32830,
+"nb": [
+"GIN",
+"SEN"
+]
+},
+{
+"a3": "GNQ",
+"ru": "Экваториальная Гвинея",
+"kk": "Экваторлық Гвинея",
+"sub": "Middle Africa",
+"cont": "Africa",
+"cap_ru": "Малабо",
+"cap_kk": "Малабо",
+"cap_ll": [
+8.783278,
+3.750015
+],
+"cap_ok": true,
+"area": 26672,
+"nb": [
+"CMR",
+"GAB"
+]
+},
+{
+"a3": "GRC",
+"ru": "Греция",
+"kk": "Грекия",
+"sub": "Southern Europe",
+"cont": "Europe",
+"cap_ru": "Афины",
+"cap_kk": "Афина",
+"cap_ll": [
+23.731375,
+37.985272
+],
+"cap_ok": true,
+"area": 131353,
+"nb": [
+"TUR",
+"BGR",
+"ALB",
+"MKD"
+]
+},
+{
+"a3": "GRD",
+"ru": "Гренада",
+"kk": "Гренада",
+"sub": "Caribbean",
+"cont": "North America",
+"cap_ru": "Сент-Джорджес",
+"cap_kk": "Сент-Джорджес",
+"cap_ll": [
+-61.741643,
+12.052633
+],
+"cap_ok": true,
+"area": 347,
+"nb": []
+},
+{
+"a3": "GTM",
+"ru": "Гватемала",
+"kk": "Гватемала",
+"sub": "Central America",
+"cont": "North America",
+"cap_ru": "Гватемала",
+"cap_kk": "Гватемала",
+"cap_ll": [
+-90.528911,
+14.623081
+],
+"cap_ok": true,
+"area": 108811,
+"nb": [
+"MEX",
+"HND",
+"BLZ",
+"SLV"
+]
+},
+{
+"a3": "GUY",
+"ru": "Гайана",
+"kk": "Гайана",
+"sub": "South America",
+"cont": "South America",
+"cap_ru": "Джорджтаун",
+"cap_kk": "Джорджтаун",
+"cap_ll": [
+-58.167029,
+6.801974
+],
+"cap_ok": true,
+"area": 211214,
+"nb": [
+"BRA",
+"VEN",
+"SUR"
+]
+},
+{
+"a3": "HND",
+"ru": "Гондурас",
+"kk": "Гондурас",
+"sub": "Central America",
+"cont": "North America",
+"cap_ru": "Тегусигальпа",
+"cap_kk": "Тегусигальпа",
+"cap_ll": [
+-87.219475,
+14.103991
+],
+"cap_ok": true,
+"area": 112237,
+"nb": [
+"NIC",
+"GTM",
+"SLV"
+]
+},
+{
+"a3": "HRV",
+"ru": "Хорватия",
+"kk": "Хорватия",
+"sub": "Southern Europe",
+"cont": "Europe",
+"cap_ru": "Загреб",
+"cap_kk": "Загреб",
+"cap_ll": [
+15.999995,
+45.800007
+],
+"cap_ok": true,
+"area": 55023,
+"nb": [
+"HUN",
+"SRB",
+"BIH",
+"SVN",
+"MNE"
+]
+},
+{
+"a3": "HTI",
+"ru": "Гаити",
+"kk": "Гаити",
+"sub": "Caribbean",
+"cont": "North America",
+"cap_ru": "Порт-о-Пренс",
+"cap_kk": "Порт-о-Пренс",
+"cap_ll": [
+-72.33798,
+18.542971
+],
+"cap_ok": true,
+"area": 26892,
+"nb": [
+"DOM"
+]
+},
+{
+"a3": "HUN",
+"ru": "Венгрия",
+"kk": "Венгрия",
+"sub": "Eastern Europe",
+"cont": "Europe",
+"cap_ru": "Будапешт",
+"cap_kk": "Будапешт",
+"cap_ll": [
+19.081375,
+47.501952
+],
+"cap_ok": true,
+"area": 93201,
+"nb": [
+"UKR",
+"ROU",
+"SRB",
+"AUT",
+"HRV",
+"SVK",
+"SVN"
+]
+},
+{
+"a3": "IDN",
+"ru": "Индонезия",
+"kk": "Индонезия",
+"sub": "South-Eastern Asia",
+"cont": "Asia",
+"cap_ru": "Джакарта",
+"cap_kk": "Джакарта",
+"cap_ll": [
+106.827492,
+-6.172472
+],
+"cap_ok": false,
+"area": 1879827,
+"nb": [
+"PNG",
+"MYS",
+"TLS"
+]
+},
+{
+"a3": "IND",
+"ru": "Индия",
+"kk": "Үндістан",
+"sub": "Southern Asia",
+"cont": "Asia",
+"cap_ru": "Нью-Дели",
+"cap_kk": "Нью-Дели",
+"cap_ll": [
+77.19998,
+28.600023
+],
+"cap_ok": true,
+"area": 3150747,
+"nb": [
+"CHN",
+"PAK",
+"MMR",
+"NPL",
+"BGD",
+"BTN"
+]
+},
+{
+"a3": "IRL",
+"ru": "Ирландия",
+"kk": "Ирландия",
+"sub": "Northern Europe",
+"cont": "Europe",
+"cap_ru": "Дублин",
+"cap_kk": "Дублин",
+"cap_ll": [
+-6.250852,
+53.335007
+],
+"cap_ok": true,
+"area": 69445,
+"nb": [
+"GBR"
+]
+},
+{
+"a3": "IRN",
+"ru": "Иран",
+"kk": "Иран",
+"sub": "Southern Asia",
+"cont": "Asia",
+"cap_ru": "Тегеран",
+"cap_kk": "Тегеран",
+"cap_ll": [
+51.422398,
+35.673889
+],
+"cap_ok": true,
+"area": 1622510,
+"nb": [
+"PAK",
+"TUR",
+"AFG",
+"TKM",
+"IRQ",
+"AZE",
+"ARM"
+]
+},
+{
+"a3": "IRQ",
+"ru": "Ирак",
+"kk": "Ирак",
+"sub": "Western Asia",
+"cont": "Asia",
+"cap_ru": "Багдад",
+"cap_kk": "Бағдат",
+"cap_ll": [
+44.391923,
+33.340594
+],
+"cap_ok": true,
+"area": 437367,
+"nb": [
+"SAU",
+"IRN",
+"TUR",
+"SYR",
+"JOR",
+"KWT"
+]
+},
+{
+"a3": "ISL",
+"ru": "Исландия",
+"kk": "Исландия",
+"sub": "Northern Europe",
+"cont": "Europe",
+"cap_ru": "Рейкьявик",
+"cap_kk": "Рейкьявик",
+"cap_ll": [
+-21.950015,
+64.150024
+],
+"cap_ok": true,
+"area": 102390,
+"nb": []
+},
+{
+"a3": "ISR",
+"ru": "Израиль",
+"kk": "Израиль",
+"sub": "Western Asia",
+"cont": "Asia",
+"cap_ru": "Иерусалим",
+"cap_kk": "Иерусалим",
+"cap_ll": [
+35.206626,
+31.778408
+],
+"cap_ok": false,
+"area": 22101,
+"nb": [
+"EGY",
+"SYR",
+"JOR",
+"LBN",
+"PSX"
+]
+},
+{
+"a3": "ITA",
+"ru": "Италия",
+"kk": "Италия",
+"sub": "Southern Europe",
+"cont": "Europe",
+"cap_ru": "Рим",
+"cap_kk": "Рим",
+"cap_ll": [
+12.481313,
+41.897902
+],
+"cap_ok": true,
+"area": 301185,
+"nb": [
+"FRA",
+"AUT",
+"CHE",
+"SVN",
+"SMR",
+"VAT"
+]
+},
+{
+"a3": "JAM",
+"ru": "Ямайка",
+"kk": "Ямайка",
+"sub": "Caribbean",
+"cont": "North America",
+"cap_ru": "Кингстон",
+"cap_kk": "Кингстон",
+"cap_ll": [
+-76.767434,
+17.977077
+],
+"cap_ok": true,
+"area": 11033,
+"nb": []
+},
+{
+"a3": "JOR",
+"ru": "Иордания",
+"kk": "Иордания",
+"sub": "Western Asia",
+"cont": "Asia",
+"cap_ru": "Амман",
+"cap_kk": "Амман",
+"cap_ll": [
+35.931354,
+31.951971
+],
+"cap_ok": true,
+"area": 88863,
+"nb": [
+"SAU",
+"IRQ",
+"SYR",
+"ISR",
+"PSX"
+]
+},
+{
+"a3": "JPN",
+"ru": "Япония",
+"kk": "Жапония",
+"sub": "Eastern Asia",
+"cont": "Asia",
+"cap_ru": "Токио",
+"cap_kk": "Токио",
+"cap_ll": [
+139.749462,
+35.686963
+],
+"cap_ok": true,
+"area": 373508,
+"nb": []
+},
+{
+"a3": "KAZ",
+"ru": "Казахстан",
+"kk": "Қазақстан",
+"sub": "Central Asia",
+"cont": "Asia",
+"cap_ru": "Астана",
+"cap_kk": "Астана",
+"cap_ll": [
+71.427774,
+51.181125
+],
+"cap_ok": true,
+"area": 2720765,
+"nb": [
+"RUS",
+"CHN",
+"TKM",
+"UZB",
+"KGZ"
+]
+},
+{
+"a3": "KEN",
+"ru": "Кения",
+"kk": "Кения",
+"sub": "Eastern Africa",
+"cont": "Africa",
+"cap_ru": "Найроби",
+"cap_kk": "Найроби",
+"cap_ll": [
+36.814711,
+-1.281401
+],
+"cap_ok": true,
+"area": 585703,
+"nb": [
+"ETH",
+"TZA",
+"SOM",
+"SDS",
+"UGA"
+]
+},
+{
+"a3": "KGZ",
+"ru": "Кыргызстан",
+"kk": "Қырғызстан",
+"sub": "Central Asia",
+"cont": "Asia",
+"cap_ru": "Бишкек",
+"cap_kk": "Бишкек",
+"cap_ll": [
+74.583258,
+42.875025
+],
+"cap_ok": true,
+"area": 198990,
+"nb": [
+"CHN",
+"KAZ",
+"UZB",
+"TJK"
+]
+},
+{
+"a3": "KHM",
+"ru": "Камбоджа",
+"kk": "Камбоджа",
+"sub": "South-Eastern Asia",
+"cont": "Asia",
+"cap_ru": "Пномпень",
+"cap_kk": "Пномпень",
+"cap_ll": [
+104.914689,
+11.551976
+],
+"cap_ok": true,
+"area": 181060,
+"nb": [
+"THA",
+"VNM",
+"LAO"
+]
+},
+{
+"a3": "KIR",
+"ru": "Кирибати",
+"kk": "Кирибати",
+"sub": "Micronesia",
+"cont": "Oceania",
+"cap_ru": "Южная Тарава",
+"cap_kk": "Южная Тарава",
+"cap_ll": [
+173.017571,
+1.338188
+],
+"cap_ok": false,
+"area": 950,
+"nb": []
+},
+{
+"a3": "KNA",
+"ru": "Сент-Китс и Невис",
+"kk": "Сент-Китс және Невис",
+"sub": "Caribbean",
+"cont": "North America",
+"cap_ru": "Бастер",
+"cap_kk": "Бастер",
+"cap_ll": [
+-62.717009,
+17.302031
+],
+"cap_ok": true,
+"area": 264,
+"nb": []
+},
+{
+"a3": "KOR",
+"ru": "Южная Корея",
+"kk": "Оңтүстік Корея",
+"sub": "Eastern Asia",
+"cont": "Asia",
+"cap_ru": "Сеул",
+"cap_kk": "Сеул",
+"cap_ll": [
+126.997785,
+37.568295
+],
+"cap_ok": true,
+"area": 98544,
+"nb": [
+"PRK"
+]
+},
+{
+"a3": "KWT",
+"ru": "Кувейт",
+"kk": "Кувейт",
+"sub": "Western Asia",
+"cont": "Asia",
+"cap_ru": "Эль-Кувейт",
+"cap_kk": "Кувейт",
+"cap_ll": [
+47.976355,
+29.371664
+],
+"cap_ok": true,
+"area": 17474,
+"nb": [
+"SAU",
+"IRQ"
+]
+},
+{
+"a3": "LAO",
+"ru": "Лаос",
+"kk": "Лаос",
+"sub": "South-Eastern Asia",
+"cont": "Asia",
+"cap_ru": "Вьентьян",
+"cap_kk": "Вьентьян",
+"cap_ll": [
+102.59998,
+17.966693
+],
+"cap_ok": true,
+"area": 228114,
+"nb": [
+"CHN",
+"MMR",
+"THA",
+"VNM",
+"KHM"
+]
+},
+{
+"a3": "LBN",
+"ru": "Ливан",
+"kk": "Ливан",
+"sub": "Western Asia",
+"cont": "Asia",
+"cap_ru": "Бейрут",
+"cap_kk": "Бейрут",
+"cap_ll": [
+35.507762,
+33.873921
+],
+"cap_ok": true,
+"area": 10004,
+"nb": [
+"SYR",
+"ISR"
+]
+},
+{
+"a3": "LBR",
+"ru": "Либерия",
+"kk": "Либерия",
+"sub": "Western Africa",
+"cont": "Africa",
+"cap_ru": "Монровия",
+"cap_kk": "Монровия",
+"cap_ll": [
+-10.79966,
+6.314582
+],
+"cap_ok": true,
+"area": 95298,
+"nb": [
+"CIV",
+"GIN",
+"SLE"
+]
+},
+{
+"a3": "LBY",
+"ru": "Ливия",
+"kk": "Ливия",
+"sub": "Northern Africa",
+"cont": "Africa",
+"cap_ru": "Триполи",
+"cap_kk": "Триполи",
+"cap_ll": [
+13.180012,
+32.8925
+],
+"cap_ok": true,
+"area": 1623761,
+"nb": [
+"DZA",
+"SDN",
+"TCD",
+"NER",
+"EGY",
+"TUN"
+]
+},
+{
+"a3": "LCA",
+"ru": "Сент-Люсия",
+"kk": "Сент-Люсия",
+"sub": "Caribbean",
+"cont": "North America",
+"cap_ru": "Кастри",
+"cap_kk": "Кастри",
+"cap_ll": [
+-61.000008,
+14.001974
+],
+"cap_ok": true,
+"area": 605,
+"nb": []
+},
+{
+"a3": "LIE",
+"ru": "Лихтенштейн",
+"kk": "Лихтенштейн",
+"sub": "Western Europe",
+"cont": "Europe",
+"cap_ru": "Вадуц",
+"cap_kk": "Вадуц",
+"cap_ll": [
+9.51667,
+47.133724
+],
+"cap_ok": true,
+"area": 137,
+"nb": [
+"AUT",
+"CHE"
+]
+},
+{
+"a3": "LKA",
+"ru": "Шри-Ланка",
+"kk": "Шри-Ланка",
+"sub": "Southern Asia",
+"cont": "Asia",
+"cap_ru": "Коломбо",
+"cap_kk": "Коломбо",
+"cap_ll": [
+79.857751,
+6.931966
+],
+"cap_ok": false,
+"area": 66291,
+"nb": []
+},
+{
+"a3": "LSO",
+"ru": "Лесото",
+"kk": "Лесото",
+"sub": "Southern Africa",
+"cont": "Africa",
+"cap_ru": "Масеру",
+"cap_kk": "Масеру",
+"cap_ll": [
+27.483273,
+-29.316674
+],
+"cap_ok": true,
+"area": 30107,
+"nb": [
+"ZAF"
+]
+},
+{
+"a3": "LTU",
+"ru": "Литва",
+"kk": "Литва",
+"sub": "Northern Europe",
+"cont": "Europe",
+"cap_ru": "Вильнюс",
+"cap_kk": "Вильнюс",
+"cap_ll": [
+25.316635,
+54.683366
+],
+"cap_ok": true,
+"area": 64939,
+"nb": [
+"RUS",
+"POL",
+"BLR",
+"LVA"
+]
+},
+{
+"a3": "LUX",
+"ru": "Люксембург",
+"kk": "Люксембург",
+"sub": "Western Europe",
+"cont": "Europe",
+"cap_ru": "Люксембург",
+"cap_kk": "Люксембург",
+"cap_ll": [
+6.130003,
+49.61166
+],
+"cap_ok": true,
+"area": 2608,
+"nb": [
+"FRA",
+"DEU",
+"BEL"
+]
+},
+{
+"a3": "LVA",
+"ru": "Латвия",
+"kk": "Латвия",
+"sub": "Northern Europe",
+"cont": "Europe",
+"cap_ru": "Рига",
+"cap_kk": "Рига",
+"cap_ll": [
+24.099965,
+56.950024
+],
+"cap_ok": true,
+"area": 64576,
+"nb": [
+"RUS",
+"BLR",
+"LTU",
+"EST"
+]
+},
+{
+"a3": "MAR",
+"ru": "Марокко",
+"kk": "Марокко",
+"sub": "Northern Africa",
+"cont": "Africa",
+"cap_ru": "Рабат",
+"cap_kk": "Рабат",
+"cap_ll": [
+-6.836408,
+34.025307
+],
+"cap_ok": true,
+"area": 591745,
+"nb": [
+"DZA",
+"ESP"
+]
+},
+{
+"a3": "MCO",
+"ru": "Монако",
+"kk": "Монако",
+"sub": "Western Europe",
+"cont": "Europe",
+"cap_ru": "Монако",
+"cap_kk": "Монако",
+"cap_ll": [
+7.406913,
+43.739646
+],
+"cap_ok": true,
+"area": 19,
+"nb": [
+"FRA"
+]
+},
+{
+"a3": "MDA",
+"ru": "Молдова",
+"kk": "Молдова",
+"sub": "Eastern Europe",
+"cont": "Europe",
+"cap_ru": "Кишинёв",
+"cap_kk": "Кишинев",
+"cap_ll": [
+28.857711,
+47.005024
+],
+"cap_ok": true,
+"area": 33206,
+"nb": [
+"UKR",
+"ROU"
+]
+},
+{
+"a3": "MDG",
+"ru": "Мадагаскар",
+"kk": "Мадагаскар",
+"sub": "Eastern Africa",
+"cont": "Africa",
+"cap_ru": "Антананариву",
+"cap_kk": "Антананариву",
+"cap_ll": [
+47.514678,
+-18.914692
+],
+"cap_ok": true,
+"area": 592984,
+"nb": []
+},
+{
+"a3": "MDV",
+"ru": "Мальдивы",
+"kk": "Мальдив аралдары",
+"sub": "Southern Asia",
+"cont": "Seven seas (open ocean)",
+"cap_ru": "Мале",
+"cap_kk": "Мале",
+"cap_ll": [
+73.499948,
+4.166708
+],
+"cap_ok": true,
+"area": 109,
+"nb": []
+},
+{
+"a3": "MEX",
+"ru": "Мексика",
+"kk": "Мексика",
+"sub": "Central America",
+"cont": "North America",
+"cap_ru": "Мехико",
+"cap_kk": "Мехико",
+"cap_ll": [
+-99.132934,
+19.444388
+],
+"cap_ok": true,
+"area": 1957847,
+"nb": [
+"USA",
+"GTM",
+"BLZ"
+]
+},
+{
+"a3": "MHL",
+"ru": "Маршалловы Острова",
+"kk": "Маршалл аралдары",
+"sub": "Micronesia",
+"cont": "Oceania",
+"cap_ru": "Маджуро",
+"cap_kk": "Маджуро",
+"cap_ll": [
+171.38,
+7.103004
+],
+"cap_ok": false,
+"area": 165,
+"nb": []
+},
+{
+"a3": "MKD",
+"ru": "Северная Македония",
+"kk": "Солтүстік Македония",
+"sub": "Southern Europe",
+"cont": "Europe",
+"cap_ru": "Скопье",
+"cap_kk": "Скопье",
+"cap_ll": [
+21.433462,
+42.000006
+],
+"cap_ok": true,
+"area": 25385,
+"nb": [
+"GRC",
+"BGR",
+"SRB",
+"ALB"
+]
+},
+{
+"a3": "MLI",
+"ru": "Мали",
+"kk": "Мали",
+"sub": "Western Africa",
+"cont": "Africa",
+"cap_ru": "Бамако",
+"cap_kk": "Бамако",
+"cap_ll": [
+-8.001985,
+12.651961
+],
+"cap_ok": true,
+"area": 1252724,
+"nb": [
+"DZA",
+"NER",
+"MRT",
+"CIV",
+"BFA",
+"GIN",
+"SEN"
+]
+},
+{
+"a3": "MLT",
+"ru": "Мальта",
+"kk": "Мальта",
+"sub": "Southern Europe",
+"cont": "Europe",
+"cap_ru": "Валлетта",
+"cap_kk": "Валлетта",
+"cap_ll": [
+14.514711,
+35.899733
+],
+"cap_ok": true,
+"area": 326,
+"nb": []
+},
+{
+"a3": "MMR",
+"ru": "Мьянма",
+"kk": "Мьянма",
+"sub": "South-Eastern Asia",
+"cont": "Asia",
+"cap_ru": "Нейпьидо",
+"cap_kk": "Нейпьидо",
+"cap_ll": [
+96.116673,
+19.768503
+],
+"cap_ok": true,
+"area": 663159,
+"nb": [
+"CHN",
+"IND",
+"THA",
+"LAO",
+"BGD"
+]
+},
+{
+"a3": "MNE",
+"ru": "Черногория",
+"kk": "Черногория",
+"sub": "Southern Europe",
+"cont": "Europe",
+"cap_ru": "Подгорица",
+"cap_kk": "Подгорица",
+"cap_ll": [
+19.266307,
+42.465973
+],
+"cap_ok": true,
+"area": 13727,
+"nb": [
+"SRB",
+"HRV",
+"BIH",
+"ALB"
+]
+},
+{
+"a3": "MNG",
+"ru": "Монголия",
+"kk": "Моңғолия",
+"sub": "Eastern Asia",
+"cont": "Asia",
+"cap_ru": "Улан-Батор",
+"cap_kk": "Ұланбатыр",
+"cap_ll": [
+106.91467,
+47.918619
+],
+"cap_ok": true,
+"area": 1564649,
+"nb": [
+"RUS",
+"CHN"
+]
+},
+{
+"a3": "MOZ",
+"ru": "Мозамбик",
+"kk": "Мозамбик",
+"sub": "Eastern Africa",
+"cont": "Africa",
+"cap_ru": "Мапуту",
+"cap_kk": "Мапуту",
+"cap_ll": [
+32.587217,
+-25.953332
+],
+"cap_ok": true,
+"area": 788449,
+"nb": [
+"ZAF",
+"TZA",
+"ZMB",
+"ZWE",
+"MWI",
+"SWZ"
+]
+},
+{
+"a3": "MRT",
+"ru": "Мавритания",
+"kk": "Мавритания",
+"sub": "Western Africa",
+"cont": "Africa",
+"cap_ru": "Нуакшот",
+"cap_kk": "Нуакшот",
+"cap_ll": [
+-15.97534,
+18.086427
+],
+"cap_ok": true,
+"area": 1036392,
+"nb": [
+"DZA",
+"MLI",
+"SEN"
+]
+},
+{
+"a3": "MUS",
+"ru": "Маврикий",
+"kk": "Маврикий",
+"sub": "Eastern Africa",
+"cont": "Seven seas (open ocean)",
+"cap_ru": "Порт-Луи",
+"cap_kk": "Порт-Луи",
+"cap_ll": [
+57.499994,
+-20.166639
+],
+"cap_ok": true,
+"area": 2014,
+"nb": []
+},
+{
+"a3": "MWI",
+"ru": "Малави",
+"kk": "Малави",
+"sub": "Eastern Africa",
+"cont": "Africa",
+"cap_ru": "Лилонгве",
+"cap_kk": "Лилонгве",
+"cap_ll": [
+33.783302,
+-13.983295
+],
+"cap_ok": true,
+"area": 119398,
+"nb": [
+"TZA",
+"MOZ",
+"ZMB"
+]
+},
+{
+"a3": "MYS",
+"ru": "Малайзия",
+"kk": "Малайзия",
+"sub": "South-Eastern Asia",
+"cont": "Asia",
+"cap_ru": "Куала-Лумпур",
+"cap_kk": "Куала-Лумпур",
+"cap_ll": [
+101.698037,
+3.168612
+],
+"cap_ok": true,
+"area": 327885,
+"nb": [
+"IDN",
+"THA",
+"BRN"
+]
+},
+{
+"a3": "NAM",
+"ru": "Намибия",
+"kk": "Намибия",
+"sub": "Southern Africa",
+"cont": "Africa",
+"cap_ru": "Виндхук",
+"cap_kk": "Виндхук",
+"cap_ll": [
+17.083546,
+-22.570006
+],
+"cap_ok": true,
+"area": 822713,
+"nb": [
+"AGO",
+"ZAF",
+"ZMB",
+"BWA",
+"ZWE"
+]
+},
+{
+"a3": "NER",
+"ru": "Нигер",
+"kk": "Нигер",
+"sub": "Western Africa",
+"cont": "Africa",
+"cap_ru": "Ниамей",
+"cap_kk": "Ниамей",
+"cap_ll": [
+2.11471,
+13.518652
+],
+"cap_ok": true,
+"area": 1181301,
+"nb": [
+"DZA",
+"LBY",
+"TCD",
+"MLI",
+"NGA",
+"BFA",
+"BEN"
+]
+},
+{
+"a3": "NGA",
+"ru": "Нигерия",
+"kk": "Нигерия",
+"sub": "Western Africa",
+"cont": "Africa",
+"cap_ru": "Абуджа",
+"cap_kk": "Абуджа",
+"cap_ll": [
+7.531382,
+9.085279
+],
+"cap_ok": true,
+"area": 907501,
+"nb": [
+"TCD",
+"NER",
+"CMR",
+"BEN"
+]
+},
+{
+"a3": "NIC",
+"ru": "Никарагуа",
+"kk": "Никарагуа",
+"sub": "Central America",
+"cont": "North America",
+"cap_ru": "Манагуа",
+"cap_kk": "Манагуа",
+"cap_ll": [
+-86.270438,
+12.154962
+],
+"cap_ok": true,
+"area": 128685,
+"nb": [
+"HND",
+"CRI"
+]
+},
+{
+"a3": "NLD",
+"ru": "Нидерланды",
+"kk": "Нидерланд",
+"sub": "Western Europe",
+"cont": "Europe",
+"cap_ru": "Амстердам",
+"cap_kk": "Амстердам",
+"cap_ll": [
+4.914694,
+52.351915
+],
+"cap_ok": true,
+"area": 37398,
+"nb": [
+"DEU",
+"BEL"
+]
+},
+{
+"a3": "NOR",
+"ru": "Норвегия",
+"kk": "Норвегия",
+"sub": "Northern Europe",
+"cont": "Europe",
+"cap_ru": "Осло",
+"cap_kk": "Осло",
+"cap_ll": [
+10.748033,
+59.918636
+],
+"cap_ok": true,
+"area": 382067,
+"nb": [
+"RUS",
+"SWE",
+"FIN"
+]
+},
+{
+"a3": "NPL",
+"ru": "Непал",
+"kk": "Непал",
+"sub": "Southern Asia",
+"cont": "Asia",
+"cap_ru": "Катманду",
+"cap_kk": "Катманду",
+"cap_ll": [
+85.314696,
+27.718638
+],
+"cap_ok": true,
+"area": 147105,
+"nb": [
+"CHN",
+"IND"
+]
+},
+{
+"a3": "NRU",
+"ru": "Науру",
+"kk": "Науру",
+"sub": "Micronesia",
+"cont": "Oceania",
+"cap_ru": null,
+"cap_kk": null,
+"cap_ll": null,
+"cap_ok": false,
+"area": 29,
+"nb": []
+},
+{
+"a3": "NZL",
+"ru": "Новая Зеландия",
+"kk": "Жаңа Зеландия",
+"sub": "Australia and New Zealand",
+"cont": "Oceania",
+"cap_ru": "Веллингтон",
+"cap_kk": "Веллингтон",
+"cap_ll": [
+174.783266,
+-41.299988
+],
+"cap_ok": true,
+"area": 268501,
+"nb": []
+},
+{
+"a3": "OMN",
+"ru": "Оман",
+"kk": "Оман",
+"sub": "Western Asia",
+"cont": "Asia",
+"cap_ru": "Маскат",
+"cap_kk": "Маскат",
+"cap_ll": [
+58.593312,
+23.613325
+],
+"cap_ok": true,
+"area": 311213,
+"nb": [
+"SAU",
+"YEM",
+"ARE"
+]
+},
+{
+"a3": "PAK",
+"ru": "Пакистан",
+"kk": "Пәкістан",
+"sub": "Southern Asia",
+"cont": "Asia",
+"cap_ru": "Исламабад",
+"cap_kk": "Исламабад",
+"cap_ll": [
+73.164689,
+33.701942
+],
+"cap_ok": true,
+"area": 872939,
+"nb": [
+"CHN",
+"IND",
+"IRN",
+"AFG"
+]
+},
+{
+"a3": "PAN",
+"ru": "Панама",
+"kk": "Панама",
+"sub": "Central America",
+"cont": "North America",
+"cap_ru": "Панама",
+"cap_kk": "Панама",
+"cap_ll": [
+-79.534983,
+8.969963
+],
+"cap_ok": true,
+"area": 74530,
+"nb": [
+"COL",
+"CRI"
+]
+},
+{
+"a3": "PER",
+"ru": "Перу",
+"kk": "Перу",
+"sub": "South America",
+"cont": "South America",
+"cap_ru": "Лима",
+"cap_kk": "Лима",
+"cap_ll": [
+-77.052008,
+-12.046067
+],
+"cap_ok": true,
+"area": 1289866,
+"nb": [
+"BRA",
+"COL",
+"BOL",
+"CHL",
+"ECU"
+]
+},
+{
+"a3": "PHL",
+"ru": "Филиппины",
+"kk": "Филиппин",
+"sub": "South-Eastern Asia",
+"cont": "Asia",
+"cap_ru": "Манила",
+"cap_kk": "Манила",
+"cap_ll": [
+120.980271,
+14.606105
+],
+"cap_ok": true,
+"area": 293291,
+"nb": []
+},
+{
+"a3": "PLW",
+"ru": "Палау",
+"kk": "Палау",
+"sub": "Micronesia",
+"cont": "Oceania",
+"cap_ru": "Мелекеок",
+"cap_kk": "Мелекеок",
+"cap_ll": [
+134.626549,
+7.487396
+],
+"cap_ok": false,
+"area": 492,
+"nb": []
+},
+{
+"a3": "PNG",
+"ru": "Папуа — Новая Гвинея",
+"kk": "Папуа — Жаңа Гвинея",
+"sub": "Melanesia",
+"cont": "Oceania",
+"cap_ru": "Порт-Морсби",
+"cap_kk": "Порт-Морсби",
+"cap_ll": [
+147.192504,
+-9.464708
+],
+"cap_ok": true,
+"area": 465147,
+"nb": [
+"IDN"
+]
+},
+{
+"a3": "POL",
+"ru": "Польша",
+"kk": "Польша",
+"sub": "Eastern Europe",
+"cont": "Europe",
+"cap_ru": "Варшава",
+"cap_kk": "Варшава",
+"cap_ll": [
+20.998054,
+52.251947
+],
+"cap_ok": true,
+"area": 313431,
+"nb": [
+"RUS",
+"UKR",
+"DEU",
+"BLR",
+"CZE",
+"LTU",
+"SVK"
+]
+},
+{
+"a3": "PRK",
+"ru": "Северная Корея",
+"kk": "Солтүстік Корея",
+"sub": "Eastern Asia",
+"cont": "Asia",
+"cap_ru": "Пхеньян",
+"cap_kk": "Пхеньян",
+"cap_ll": [
+125.752745,
+39.021385
+],
+"cap_ok": true,
+"area": 122379,
+"nb": [
+"RUS",
+"CHN",
+"KOR"
+]
+},
+{
+"a3": "PRT",
+"ru": "Португалия",
+"kk": "Португалия",
+"sub": "Southern Europe",
+"cont": "Europe",
+"cap_ru": "Лиссабон",
+"cap_kk": "Лиссабон",
+"cap_ll": [
+-9.146812,
+38.724669
+],
+"cap_ok": true,
+"area": 91391,
+"nb": [
+"ESP"
+]
+},
+{
+"a3": "PRY",
+"ru": "Парагвай",
+"kk": "Парагвай",
+"sub": "South America",
+"cont": "South America",
+"cap_ru": "Асунсьон",
+"cap_kk": "Асунсьон",
+"cap_ll": [
+-57.643451,
+-25.294457
+],
+"cap_ok": true,
+"area": 399901,
+"nb": [
+"BRA",
+"ARG",
+"BOL"
+]
+},
+{
+"a3": "PSX",
+"ru": "Палестина",
+"kk": "Палестина",
+"sub": "Western Asia",
+"cont": "Asia",
+"cap_ru": null,
+"cap_kk": null,
+"cap_ll": null,
+"cap_ok": false,
+"area": 6074,
+"nb": [
+"EGY",
+"JOR",
+"ISR"
+]
+},
+{
+"a3": "QAT",
+"ru": "Катар",
+"kk": "Катар",
+"sub": "Western Asia",
+"cont": "Asia",
+"cap_ru": "Доха",
+"cap_kk": "Доха",
+"cap_ll": [
+51.532968,
+25.286556
+],
+"cap_ok": true,
+"area": 11150,
+"nb": [
+"SAU"
+]
+},
+{
+"a3": "ROU",
+"ru": "Румыния",
+"kk": "Румыния",
+"sub": "Eastern Europe",
+"cont": "Europe",
+"cap_ru": "Бухарест",
+"cap_kk": "Бухарест",
+"cap_ll": [
+26.098001,
+44.435318
+],
+"cap_ok": true,
+"area": 236377,
+"nb": [
+"UKR",
+"BGR",
+"HUN",
+"SRB",
+"MDA"
+]
+},
+{
+"a3": "RUS",
+"ru": "Россия",
+"kk": "Ресей",
+"sub": "Eastern Europe",
+"cont": "Europe",
+"cap_ru": "Москва",
+"cap_kk": "Мәскеу",
+"cap_ll": [
+37.613577,
+55.75411
+],
+"cap_ok": true,
+"area": 16953104,
+"nb": [
+"CHN",
+"KAZ",
+"MNG",
+"UKR",
+"NOR",
+"FIN",
+"POL",
+"BLR",
+"PRK",
+"AZE",
+"GEO",
+"LTU",
+"LVA",
+"EST"
+]
+},
+{
+"a3": "RWA",
+"ru": "Руанда",
+"kk": "Руанда",
+"sub": "Eastern Africa",
+"cont": "Africa",
+"cap_ru": "Кигали",
+"cap_kk": "Кигали",
+"cap_ll": [
+30.058586,
+-1.951644
+],
+"cap_ok": true,
+"area": 25305,
+"nb": [
+"COD",
+"TZA",
+"UGA",
+"BDI"
+]
+},
+{
+"a3": "SAU",
+"ru": "Саудовская Аравия",
+"kk": "Сауд Арабиясы",
+"sub": "Western Asia",
+"cont": "Asia",
+"cap_ru": "Эр-Рияд",
+"cap_kk": "Эр-Рияд",
+"cap_ll": [
+46.770796,
+24.642779
+],
+"cap_ok": true,
+"area": 1921725,
+"nb": [
+"YEM",
+"IRQ",
+"OMN",
+"JOR",
+"ARE",
+"KWT",
+"QAT"
+]
+},
+{
+"a3": "SDN",
+"ru": "Судан",
+"kk": "Судан",
+"sub": "Northern Africa",
+"cont": "Africa",
+"cap_ru": "Хартум",
+"cap_kk": "Хартум",
+"cap_ll": [
+32.532233,
+15.590024
+],
+"cap_ok": true,
+"area": 1855614,
+"nb": [
+"LBY",
+"TCD",
+"ETH",
+"EGY",
+"SDS",
+"CAF",
+"ERI"
+]
+},
+{
+"a3": "SDS",
+"ru": "Южный Судан",
+"kk": "Оңтүстік Судан",
+"sub": "Eastern Africa",
+"cont": "Africa",
+"cap_ru": "Джуба",
+"cap_kk": "Джуба",
+"cap_ll": [
+31.58,
+4.85
+],
+"cap_ok": true,
+"area": 626862,
+"nb": [
+"COD",
+"SDN",
+"ETH",
+"CAF",
+"KEN",
+"UGA"
+]
+},
+{
+"a3": "SEN",
+"ru": "Сенегал",
+"kk": "Сенегал",
+"sub": "Western Africa",
+"cont": "Africa",
+"cap_ru": "Дакар",
+"cap_kk": "Дакар",
+"cap_ll": [
+-17.475076,
+14.717778
+],
+"cap_ok": true,
+"area": 196224,
+"nb": [
+"MLI",
+"MRT",
+"GIN",
+"GNB",
+"GMB"
+]
+},
+{
+"a3": "SGP",
+"ru": "Сингапур",
+"kk": "Сингапур",
+"sub": "South-Eastern Asia",
+"cont": "Asia",
+"cap_ru": "Сингапур",
+"cap_kk": "Сингапур",
+"cap_ll": [
+103.853875,
+1.294979
+],
+"cap_ok": true,
+"area": 511,
+"nb": []
+},
+{
+"a3": "SLB",
+"ru": "Соломоновы Острова",
+"kk": "Соломон аралдары",
+"sub": "Melanesia",
+"cont": "Oceania",
+"cap_ru": "Хониара",
+"cap_kk": "Хониара",
+"cap_ll": [
+159.949766,
+-9.437994
+],
+"cap_ok": true,
+"area": 27199,
+"nb": []
+},
+{
+"a3": "SLE",
+"ru": "Сьерра-Леоне",
+"kk": "Сьерра-Леоне",
+"sub": "Western Africa",
+"cont": "Africa",
+"cap_ru": "Фритаун",
+"cap_kk": "Фритаун",
+"cap_ll": [
+-13.236162,
+8.471957
+],
+"cap_ok": true,
+"area": 71612,
+"nb": [
+"GIN",
+"LBR"
+]
+},
+{
+"a3": "SLV",
+"ru": "Сальвадор",
+"kk": "Сальвадор",
+"sub": "Central America",
+"cont": "North America",
+"cap_ru": "Сан-Сальвадор",
+"cap_kk": "Сан-Сальвадор",
+"cap_ll": [
+-89.204987,
+13.711948
+],
+"cap_ok": true,
+"area": 20539,
+"nb": [
+"HND",
+"GTM"
+]
+},
+{
+"a3": "SMR",
+"ru": "Сан-Марино",
+"kk": "Сан-Марино",
+"sub": "Southern Europe",
+"cont": "Europe",
+"cap_ru": "Сан-Марино",
+"cap_kk": "Сан-Марино",
+"cap_ll": [
+12.44177,
+43.936096
+],
+"cap_ok": true,
+"area": 60,
+"nb": [
+"ITA"
+]
+},
+{
+"a3": "SOM",
+"ru": "Сомали",
+"kk": "Сомали",
+"sub": "Eastern Africa",
+"cont": "Africa",
+"cap_ru": "Могадишо",
+"cap_kk": "Могадишо",
+"cap_ll": [
+45.364732,
+2.068627
+],
+"cap_ok": true,
+"area": 639222,
+"nb": [
+"ETH",
+"KEN",
+"DJI"
+]
+},
+{
+"a3": "SRB",
+"ru": "Сербия",
+"kk": "Сербия",
+"sub": "Southern Europe",
+"cont": "Europe",
+"cap_ru": "Белград",
+"cap_kk": "Белград",
+"cap_ll": [
+20.466045,
+44.820591
+],
+"cap_ok": true,
+"area": 88542,
+"nb": [
+"ROU",
+"BGR",
+"HUN",
+"HRV",
+"BIH",
+"ALB",
+"MKD",
+"MNE"
+]
+},
+{
+"a3": "STP",
+"ru": "Сан-Томе и Принсипи",
+"kk": "Сан-Томе және Принсипи",
+"sub": "Middle Africa",
+"cont": "Africa",
+"cap_ru": "Сан-Томе",
+"cap_kk": "Сан-Томе",
+"cap_ll": [
+6.733325,
+0.333402
+],
+"cap_ok": true,
+"area": 1037,
+"nb": []
+},
+{
+"a3": "SUR",
+"ru": "Суринам",
+"kk": "Суринам",
+"sub": "South America",
+"cont": "South America",
+"cap_ru": "Парамарибо",
+"cap_kk": "Парамарибо",
+"cap_ll": [
+-55.167031,
+5.83503
+],
+"cap_ok": true,
+"area": 145124,
+"nb": [
+"BRA",
+"FRA",
+"GUY"
+]
+},
+{
+"a3": "SVK",
+"ru": "Словакия",
+"kk": "Словакия",
+"sub": "Eastern Europe",
+"cont": "Europe",
+"cap_ru": "Братислава",
+"cap_kk": "Братислава",
+"cap_ll": [
+17.116981,
+48.150018
+],
+"cap_ok": true,
+"area": 48458,
+"nb": [
+"UKR",
+"POL",
+"HUN",
+"AUT",
+"CZE"
+]
+},
+{
+"a3": "SVN",
+"ru": "Словения",
+"kk": "Словения",
+"sub": "Southern Europe",
+"cont": "Europe",
+"cap_ru": "Любляна",
+"cap_kk": "Любляна",
+"cap_ll": [
+14.514969,
+46.055288
+],
+"cap_ok": true,
+"area": 20327,
+"nb": [
+"ITA",
+"HUN",
+"AUT",
+"HRV"
+]
+},
+{
+"a3": "SWE",
+"ru": "Швеция",
+"kk": "Швеция",
+"sub": "Northern Europe",
+"cont": "Europe",
+"cap_ru": "Стокгольм",
+"cap_kk": "Стокгольм",
+"cap_ll": [
+18.095389,
+59.352706
+],
+"cap_ok": true,
+"area": 446178,
+"nb": [
+"NOR",
+"FIN"
+]
+},
+{
+"a3": "SWZ",
+"ru": "Эсватини",
+"kk": "Эсватини",
+"sub": "Southern Africa",
+"cont": "Africa",
+"cap_ru": "Мбабане",
+"cap_kk": "Мбабане",
+"cap_ll": [
+31.133335,
+-26.316651
+],
+"cap_ok": true,
+"area": 17112,
+"nb": [
+"ZAF",
+"MOZ"
+]
+},
+{
+"a3": "SYC",
+"ru": "Сейшельские Острова",
+"kk": "Сейшель аралдары",
+"sub": "Eastern Africa",
+"cont": "Seven seas (open ocean)",
+"cap_ru": "Виктория",
+"cap_kk": "Виктория",
+"cap_ll": [
+55.44999,
+-4.616632
+],
+"cap_ok": true,
+"area": 436,
+"nb": []
+},
+{
+"a3": "SYR",
+"ru": "Сирия",
+"kk": "Сирия",
+"sub": "Western Asia",
+"cont": "Asia",
+"cap_ru": "Дамаск",
+"cap_kk": "Дамаск",
+"cap_ll": [
+36.29805,
+33.50198
+],
+"cap_ok": true,
+"area": 185939,
+"nb": [
+"TUR",
+"IRQ",
+"JOR",
+"ISR",
+"LBN"
+]
+},
+{
+"a3": "TCD",
+"ru": "Чад",
+"kk": "Чад",
+"sub": "Middle Africa",
+"cont": "Africa",
+"cap_ru": "Нджамена",
+"cap_kk": "Нджамена",
+"cap_ll": [
+15.047203,
+12.115042
+],
+"cap_ok": true,
+"area": 1266282,
+"nb": [
+"SDN",
+"LBY",
+"NER",
+"NGA",
+"CAF",
+"CMR"
+]
+},
+{
+"a3": "TGO",
+"ru": "Того",
+"kk": "Того",
+"sub": "Western Africa",
+"cont": "Africa",
+"cap_ru": "Ломе",
+"cap_kk": "Ломе",
+"cap_ll": [
+1.220811,
+6.133883
+],
+"cap_ok": true,
+"area": 56863,
+"nb": [
+"BFA",
+"GHA",
+"BEN"
+]
+},
+{
+"a3": "THA",
+"ru": "Таиланд",
+"kk": "Тайланд",
+"sub": "South-Eastern Asia",
+"cont": "Asia",
+"cap_ru": "Бангкок",
+"cap_kk": "Бангкок",
+"cap_ll": [
+100.514699,
+13.751945
+],
+"cap_ok": true,
+"area": 514454,
+"nb": [
+"MMR",
+"MYS",
+"LAO",
+"KHM"
+]
+},
+{
+"a3": "TJK",
+"ru": "Таджикистан",
+"kk": "Тәжікстан",
+"sub": "Central Asia",
+"cont": "Asia",
+"cap_ru": "Душанбе",
+"cap_kk": "Душанбе",
+"cap_ll": [
+68.773879,
+38.560035
+],
+"cap_ok": true,
+"area": 142238,
+"nb": [
+"CHN",
+"AFG",
+"UZB",
+"KGZ"
+]
+},
+{
+"a3": "TKM",
+"ru": "Туркменистан",
+"kk": "Түрікменстан",
+"sub": "Central Asia",
+"cont": "Asia",
+"cap_ru": "Ашхабад",
+"cap_kk": "Ашхабад",
+"cap_ll": [
+58.383299,
+37.949995
+],
+"cap_ok": true,
+"area": 470850,
+"nb": [
+"KAZ",
+"IRN",
+"AFG",
+"UZB"
+]
+},
+{
+"a3": "TLS",
+"ru": "Восточный Тимор",
+"kk": "Тимор-Лесте",
+"sub": "South-Eastern Asia",
+"cont": "Asia",
+"cap_ru": "Дили",
+"cap_kk": "Дили",
+"cap_ll": [
+125.579456,
+-8.559388
+],
+"cap_ok": true,
+"area": 15082,
+"nb": [
+"IDN"
+]
+},
+{
+"a3": "TON",
+"ru": "Тонга",
+"kk": "Тонга",
+"sub": "Polynesia",
+"cont": "Oceania",
+"cap_ru": "Нукуалофа",
+"cap_kk": "Нукуалофа",
+"cap_ll": [
+-175.220565,
+-21.138512
+],
+"cap_ok": true,
+"area": 603,
+"nb": []
+},
+{
+"a3": "TTO",
+"ru": "Тринидад и Тобаго",
+"kk": "Тринидад және Тобаго",
+"sub": "Caribbean",
+"cont": "North America",
+"cap_ru": "Порт-оф-Спейн",
+"cap_kk": "Порт-оф-Спейн",
+"cap_ll": [
+-61.517031,
+10.651997
+],
+"cap_ok": true,
+"area": 5123,
+"nb": []
+},
+{
+"a3": "TUN",
+"ru": "Тунис",
+"kk": "Тунис",
+"sub": "Northern Africa",
+"cont": "Africa",
+"cap_ru": "Тунис",
+"cap_kk": "Тунис",
+"cap_ll": [
+10.179678,
+36.802778
+],
+"cap_ok": true,
+"area": 156612,
+"nb": [
+"DZA",
+"LBY"
+]
+},
+{
+"a3": "TUR",
+"ru": "Турция",
+"kk": "Түркия",
+"sub": "Western Asia",
+"cont": "Asia",
+"cap_ru": "Анкара",
+"cap_kk": "Анкара",
+"cap_ll": [
+32.862446,
+39.929184
+],
+"cap_ok": true,
+"area": 780080,
+"nb": [
+"IRN",
+"IRQ",
+"SYR",
+"GRC",
+"BGR",
+"AZE",
+"GEO",
+"ARM"
+]
+},
+{
+"a3": "TUV",
+"ru": "Тувалу",
+"kk": "Тувалу",
+"sub": "Polynesia",
+"cont": "Oceania",
+"cap_ru": "Фунафути",
+"cap_kk": "Фунафути",
+"cap_ll": [
+179.216647,
+-8.516652
+],
+"cap_ok": false,
+"area": 23,
+"nb": []
+},
+{
+"a3": "TZA",
+"ru": "Танзания",
+"kk": "Танзания",
+"sub": "Eastern Africa",
+"cont": "Africa",
+"cap_ru": "Додома",
+"cap_kk": "Додома",
+"cap_ll": [
+35.75,
+-6.17
+],
+"cap_ok": true,
+"area": 941506,
+"nb": [
+"COD",
+"MOZ",
+"ZMB",
+"KEN",
+"UGA",
+"MWI",
+"BDI",
+"RWA"
+]
+},
+{
+"a3": "UGA",
+"ru": "Уганда",
+"kk": "Уганда",
+"sub": "Eastern Africa",
+"cont": "Africa",
+"cap_ru": "Кампала",
+"cap_kk": "Кампала",
+"cap_ll": [
+32.581378,
+0.318605
+],
+"cap_ok": true,
+"area": 241854,
+"nb": [
+"COD",
+"TZA",
+"SDS",
+"KEN",
+"RWA"
+]
+},
+{
+"a3": "UKR",
+"ru": "Украина",
+"kk": "Украина",
+"sub": "Eastern Europe",
+"cont": "Europe",
+"cap_ru": "Киев",
+"cap_kk": "Киев",
+"cap_ll": [
+30.514682,
+50.435313
+],
+"cap_ok": true,
+"area": 599095,
+"nb": [
+"RUS",
+"POL",
+"ROU",
+"BLR",
+"HUN",
+"SVK",
+"MDA"
+]
+},
+{
+"a3": "URY",
+"ru": "Уругвай",
+"kk": "Уругвай",
+"sub": "South America",
+"cont": "South America",
+"cap_ru": "Монтевидео",
+"cap_kk": "Монтевидео",
+"cap_ll": [
+-56.172998,
+-34.856096
+],
+"cap_ok": true,
+"area": 177342,
+"nb": [
+"BRA",
+"ARG"
+]
+},
+{
+"a3": "USA",
+"ru": "США",
+"kk": "АҚШ",
+"sub": "Northern America",
+"cont": "North America",
+"cap_ru": "Вашингтон",
+"cap_kk": "Вашингтон",
+"cap_ll": [
+-77.011364,
+38.901495
+],
+"cap_ok": true,
+"area": 9464228,
+"nb": [
+"CAN",
+"MEX"
+]
+},
+{
+"a3": "UZB",
+"ru": "Узбекистан",
+"kk": "Өзбекстан",
+"sub": "Central Asia",
+"cont": "Asia",
+"cap_ru": "Ташкент",
+"cap_kk": "Ташкент",
+"cap_ll": [
+69.292987,
+41.313648
+],
+"cap_ok": true,
+"area": 447830,
+"nb": [
+"KAZ",
+"AFG",
+"TKM",
+"KGZ",
+"TJK"
+]
+},
+{
+"a3": "VAT",
+"ru": "Ватикан",
+"kk": "Ватикан",
+"sub": "Southern Europe",
+"cont": "Europe",
+"cap_ru": "Ватикан",
+"cap_kk": "Ватикан",
+"cap_ll": [
+12.453387,
+41.903282
+],
+"cap_ok": true,
+"area": 0,
+"nb": [
+"ITA"
+]
+},
+{
+"a3": "VCT",
+"ru": "Сент-Винсент и Гренадины",
+"kk": "Сент-Винсент және Гренадиндер",
+"sub": "Caribbean",
+"cont": "North America",
+"cap_ru": "Кингстаун",
+"cap_kk": "Кингстаун",
+"cap_ll": [
+-61.212062,
+13.148279
+],
+"cap_ok": true,
+"area": 368,
+"nb": []
+},
+{
+"a3": "VEN",
+"ru": "Венесуэла",
+"kk": "Венесуэла",
+"sub": "South America",
+"cont": "South America",
+"cap_ru": "Каракас",
+"cap_kk": "Каракас",
+"cap_ll": [
+-66.918983,
+10.502944
+],
+"cap_ok": true,
+"area": 912684,
+"nb": [
+"BRA",
+"COL",
+"GUY"
+]
+},
+{
+"a3": "VNM",
+"ru": "Вьетнам",
+"kk": "Вьетнам",
+"sub": "South-Eastern Asia",
+"cont": "Asia",
+"cap_ru": "Ханой",
+"cap_kk": "Ханой",
+"cap_ll": [
+105.848068,
+21.035273
+],
+"cap_ok": true,
+"area": 328892,
+"nb": [
+"CHN",
+"LAO",
+"KHM"
+]
+},
+{
+"a3": "VUT",
+"ru": "Вануату",
+"kk": "Вануату",
+"sub": "Melanesia",
+"cont": "Oceania",
+"cap_ru": "Порт-Вила",
+"cap_kk": "Порт-Вила",
+"cap_ll": [
+168.316641,
+-17.73335
+],
+"cap_ok": true,
+"area": 12297,
+"nb": []
+},
+{
+"a3": "WSM",
+"ru": "Самоа",
+"kk": "Самоа",
+"sub": "Polynesia",
+"cont": "Oceania",
+"cap_ru": "Апиа",
+"cap_kk": "Апиа",
+"cap_ll": [
+-171.738642,
+-13.841545
+],
+"cap_ok": true,
+"area": 2780,
+"nb": []
+},
+{
+"a3": "YEM",
+"ru": "Йемен",
+"kk": "Йемен",
+"sub": "Western Asia",
+"cont": "Asia",
+"cap_ru": "Сана",
+"cap_kk": "Сана",
+"cap_ll": [
+44.204648,
+15.356679
+],
+"cap_ok": true,
+"area": 453076,
+"nb": [
+"SAU",
+"OMN"
+]
+},
+{
+"a3": "ZAF",
+"ru": "ЮАР",
+"kk": "Оңтүстік Африка",
+"sub": "Southern Africa",
+"cont": "Africa",
+"cap_ru": "Претория",
+"cap_kk": "Претория",
+"cap_ll": [
+28.19,
+-25.75
+],
+"cap_ok": true,
+"area": 1219827,
+"nb": [
+"NAM",
+"MOZ",
+"BWA",
+"ZWE",
+"LSO",
+"SWZ"
+]
+},
+{
+"a3": "ZMB",
+"ru": "Замбия",
+"kk": "Замбия",
+"sub": "Eastern Africa",
+"cont": "Africa",
+"cap_ru": "Лусака",
+"cap_kk": "Лусака",
+"cap_ll": [
+28.281382,
+-15.414698
+],
+"cap_ok": true,
+"area": 751915,
+"nb": [
+"COD",
+"AGO",
+"TZA",
+"NAM",
+"MOZ",
+"BWA",
+"ZWE",
+"MWI"
+]
+},
+{
+"a3": "ZWE",
+"ru": "Зимбабве",
+"kk": "Зимбабве",
+"sub": "Eastern Africa",
+"cont": "Africa",
+"cap_ru": "Хараре",
+"cap_kk": "Хараре",
+"cap_ll": [
+31.042764,
+-17.815844
+],
+"cap_ok": true,
+"area": 389337,
+"nb": [
+"ZAF",
+"NAM",
+"MOZ",
+"ZMB",
+"BWA"
+]
+}
+]

@@ -1,0 +1,16 @@
+node_modules/
+package.json
+package-lock.json
+run.log
+__pycache__/
+year/music2/*
+!year/music2/music.json
+year/sfx/*
+!year/sfx/credits.json
+year/emoji/
+year/out/
+year/slides/
+insta/*.mp4
+insta/*.zip
+insta/cap_now.txt
+insta/drive_ids.json

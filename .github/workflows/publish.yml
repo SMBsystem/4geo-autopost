@@ -1,0 +1,116 @@
+# Публикация постов 4GEO в Instagram по годовому плану (year/4geo-plan-god.csv), без Claude.
+# Слоты по Астане (UTC+5): 13:00, 16:00, 19:00 и 21:00. На каждый слот — три запуска на случай задержки GitHub;
+# скрипт публикует только пост своего часа и только один раз (журнал insta/published.json + проверка подписи в Instagram).
+name: publish
+
+on:
+  schedule:
+    - cron: '37 7 * * *'    # 12:37 → слот 13:00
+    - cron: '7 8 * * *'     # 13:07
+    - cron: '22 8 * * *'    # 13:22
+    - cron: '37 10 * * *'   # 15:37 → слот 16:00
+    - cron: '7 11 * * *'
+    - cron: '22 11 * * *'
+    - cron: '37 13 * * *'   # 18:37 → слот 19:00
+    - cron: '7 14 * * *'
+    - cron: '22 14 * * *'
+    - cron: '37 15 * * *'   # 20:37 → слот 21:00 (песни)
+    - cron: '7 16 * * *'
+  workflow_dispatch:
+    inputs:
+      geo_now:
+        description: 'Время по Астане, как будто сейчас (например 2026-12-21T12:55). Пусто — настоящее время.'
+        required: false
+      dry:
+        description: 'Только проверить, не публиковать (true/false)'
+        required: false
+        default: 'false'
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Проверка ключа Instagram
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: |
+          if [ -z "$IG_TOKEN" ]; then echo "Нет секрета IG_TOKEN"; exit 1; fi
+          TOK=$(echo "$IG_TOKEN" | awk '{print $NF}')
+          echo "::add-mask::$TOK"
+          R=$(curl -sS -H "Authorization: OAuth $TOK" "https://graph.facebook.com/v21.0/17841468473116158?fields=username")
+          echo "$R" | grep -q '"username"' && echo "Ключ работает: $(echo "$R" | python3 -c 'import sys,json;print(json.load(sys.stdin)["username"])')" || { echo "Ключ не работает: $(echo "$R" | python3 -c 'import sys,json;print(json.load(sys.stdin).get("error",{}).get("message","?"))')"; exit 1; }
+
+      - name: Системные пакеты и шрифты
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
+          sudo mkdir -p /usr/share/fonts/opentype/inter
+          sudo cp fonts/*.otf /usr/share/fonts/opentype/inter/
+          fc-cache -f > /dev/null
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Библиотеки Python
+        run: pip install -q shapely==2.2.0 pyproj==3.8.0 pillow==12.3.0 numpy==2.5.3
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Браузер для каруселей
+        run: |
+          npm init -y > /dev/null
+          npm install -s playwright@1.63.0
+          npx playwright install --with-deps chromium > /dev/null
+
+      - name: Кэш музыки и звуков
+        uses: actions/cache@v4
+        with:
+          path: |
+            year/music2
+            year/sfx
+            year/emoji
+          key: media-${{ hashFiles('year/music2/music.json', 'year/sfx/credits.json') }}
+
+      - name: Музыка, звуки, эмодзи
+        run: python3 year/restore_media.py
+
+      - name: Публикация
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          SLIDES_BASE: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
+          DRIVE_IDS: ${{ secrets.DRIVE_IDS }}
+          GEO_NOW: ${{ github.event.inputs.geo_now }}
+          GEO_DRY: ${{ github.event.inputs.dry == 'true' && '1' || '' }}
+        run: |
+          git config user.name "4geo-autopost"
+          git config user.email "4geo-autopost@users.noreply.github.com"
+          if [ -z "$IG_TOKEN" ]; then echo "Нет секрета IG_TOKEN"; exit 1; fi
+          if [ -z "$DRIVE_IDS" ]; then echo "Нет секрета DRIVE_IDS (номера файлов на Google Диске)"; exit 1; fi
+          python3 insta/publish_slot.py 2>&1 | grep -v -i "access_token" | tee run.log
+
+      - name: Сохранить журнал
+        if: always()
+        run: |
+          git add insta/published.json insta/carousels.json
+          if ! git diff --cached --quiet; then
+            git commit -qm "журнал публикаций $(date -u +%F' '%H:%M)"
+            for i in 1 2 3 4 5; do git push -q && break; git pull -q --rebase; sleep 5; done
+          fi
+
+      - name: Итог
+        run: |
+          grep -E "^(OK|ALREADY_POSTED|nothing due|DRY)" run.log || true
+          if grep -qE "^(FAILED|WAITING_UPLOAD)" run.log; then echo "Есть сбой — смотри лог выше"; exit 1; fi
