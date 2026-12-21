@@ -25,6 +25,11 @@ rows = list(csv.reader(open(GEN + '/4geo-plan-god.csv', encoding='utf-8-sig')))[
 due = [r for r in rows if r[0] == today.isoformat() and (r[3].endswith('.mp4') or r[3].startswith('v2:') or r[3].startswith('carousel:') or r[3].startswith('gen') or r[3].startswith('ready:'))
        and -1800 <= (datetime.datetime.combine(today, datetime.time(*map(int, r[1].split(':')))) - now).total_seconds() <= 3900
        and (r[0] + ' ' + r[1]) not in log]
+if os.environ.get('CATCHUP'):   # GitHub's schedule often runs hours late or skips runs: take the oldest post still missing from the last 36 hours,
+    sdt = lambda r: datetime.datetime.combine(datetime.date.fromisoformat(r[0]), datetime.time(*map(int, r[1].split(':'))))   # one per run, only 09:00–23:30
+    kind = lambda r: r[3].endswith('.mp4') or r[3].startswith(('v2:', 'carousel:', 'gen', 'ready:'))
+    due = [] if not datetime.time(9, 0) <= now.time() <= datetime.time(23, 30) else sorted(
+        [r for r in rows if kind(r) and (sdt(r) - now).total_seconds() <= 900 and (now - sdt(r)).total_seconds() <= 36 * 3600 and (r[0] + ' ' + r[1]) not in log], key=sdt)[:1]
 def host_slides(k, out):
     """GitHub Actions: Instagram needs public links to the slides, so they go into this (public) repository."""
     R = os.path.dirname(H); d = 'slides/' + safe(k); os.makedirs(R + '/' + d, exist_ok=True)

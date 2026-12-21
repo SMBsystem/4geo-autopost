@@ -1,21 +1,11 @@
 # Публикация постов 4GEO в Instagram по годовому плану (year/4geo-plan-god.csv), без Claude.
-# Слоты по Астане (UTC+5): 13:00, 16:00, 19:00 и 21:00. На каждый слот — три запуска на случай задержки GitHub;
-# скрипт публикует только пост своего часа и только один раз (журнал insta/published.json + проверка подписи в Instagram).
+# Слоты по Астане (UTC+5): 13:00, 16:00, 19:00 и 21:00. Запуск каждые 30 минут: публикуется самый старый ещё не вышедший пост
+# за последние 36 часов (не раньше чем за 15 минут до его времени, только с 9:00 до 23:30), по одному за запуск, и только один раз.
 name: publish
 
 on:
   schedule:
-    - cron: '37 7 * * *'    # 12:37 → слот 13:00
-    - cron: '7 8 * * *'     # 13:07
-    - cron: '22 8 * * *'    # 13:22
-    - cron: '37 10 * * *'   # 15:37 → слот 16:00
-    - cron: '7 11 * * *'
-    - cron: '22 11 * * *'
-    - cron: '37 13 * * *'   # 18:37 → слот 19:00
-    - cron: '7 14 * * *'
-    - cron: '22 14 * * *'
-    - cron: '37 15 * * *'   # 20:37 → слот 21:00 (песни)
-    - cron: '7 16 * * *'
+    - cron: '15,45 3-18 * * *'   # каждые 30 минут с 08:45 до 23:45 по Астане; GitHub часто опаздывает — скрипт сам догоняет пропущенное
   workflow_dispatch:
     inputs:
       geo_now:
@@ -92,6 +82,7 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           SLIDES_BASE: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
           DRIVE_IDS: ${{ secrets.DRIVE_IDS }}
+          CATCHUP: '1'
           GEO_NOW: ${{ github.event.inputs.geo_now }}
           GEO_DRY: ${{ github.event.inputs.dry == 'true' && '1' || '' }}
         run: |
