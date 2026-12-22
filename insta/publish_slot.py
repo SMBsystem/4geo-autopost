@@ -153,7 +153,7 @@ for r in due:
                 if not os.path.exists(zp): subprocess.run(['curl', '-sS', '-L', '-m', '1800', '-o', zp, 'https://drive.usercontent.google.com/download?id=%s&export=download&confirm=t' % DV[tp][4:]])
                 try:
                     with zipfile.ZipFile(zp) as z: open(local, 'wb').write(z.read('4geo-%s-kz.mp4' % tp))
-                except Exception as e: print('zip error', e)
+                except Exception as e: print('zip error', e, '(Google Диск закрыл доступ по ссылке?)' if b'accounts.google.com' in open(zp, 'rb').read(20000) else '')
             else: subprocess.run(['curl', '-sS', '-L', '-m', '900', '-o', local, 'https://drive.usercontent.google.com/download?id=%s&export=download&confirm=t' % DV[tp]])
         if not os.path.exists(local) or os.path.getsize(local) < 1000000: print('FAILED', r[0], r[1], name, 'video not ready', local); continue
         cap = H + '/cap_now.txt'; open(cap, 'w', encoding='utf-8').write(r[5])
@@ -180,7 +180,10 @@ for r in due:
         zid = ZIP['adi'] if (lang == 'kz' and n in ADI) else ZIP[part(n)]
         zp = H + '/dl_%s.zip' % zid
         subprocess.run(['curl', '-sS', '-L', '-m', '1800', '-o', zp, 'https://drive.usercontent.google.com/download?id=%s&export=download&confirm=t' % zid], check=True)
-        with zipfile.ZipFile(zp) as z: z.extract(name, H); local = H + '/' + name
+        try:
+            with zipfile.ZipFile(zp) as z: z.extract(name, H); local = H + '/' + name
+        except Exception as e:
+            print('FAILED', r[0], r[1], name, 'Google Диск не отдал архив (закрыт доступ по ссылке?)' if b'accounts.google.com' in open(zp, 'rb').read(20000) else 'zip error %s' % e); continue
     cap = H + '/cap_now.txt'; open(cap, 'w', encoding='utf-8').write(r[5])
     covers = IDS['covers']
     cid = covers.get(name[:-4])

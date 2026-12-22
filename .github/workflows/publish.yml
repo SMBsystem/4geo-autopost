@@ -90,6 +90,7 @@ jobs:
           git config user.email "4geo-autopost@users.noreply.github.com"
           if [ -z "$IG_TOKEN" ]; then echo "Нет секрета IG_TOKEN"; exit 1; fi
           if [ -z "$DRIVE_IDS" ]; then echo "Нет секрета DRIVE_IDS (номера файлов на Google Диске)"; exit 1; fi
+          set -o pipefail
           python3 insta/publish_slot.py 2>&1 | grep -v -i "access_token" | tee run.log
 
       - name: Сохранить журнал
@@ -104,4 +105,4 @@ jobs:
       - name: Итог
         run: |
           grep -E "^(OK|ALREADY_POSTED|nothing due|DRY)" run.log || true
-          if grep -qE "^(FAILED|WAITING_UPLOAD)" run.log; then echo "Есть сбой — смотри лог выше"; exit 1; fi
+          if grep -qE "^(FAILED|WAITING_UPLOAD|Traceback)" run.log; then echo "Есть сбой — смотри лог выше"; exit 1; fi
